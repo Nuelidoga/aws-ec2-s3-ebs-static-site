@@ -179,31 +179,31 @@ Order matters because some resources block deletion of others:
 
 | Step | Screenshot |
 |---|---|
-| Create bucket | ![Create bucket](images/aw1.png) |
-| Bucket created | ![Bucket created](images/sw2.png) |
-| Policy created | ![Policy created](images/aw3.png) |
-| Role created | ![Role created](images/aw4.png) |
-| Role with policy | ![Role permissions](images/aw5.png) |
-| Trust relationship | ![Trust relationship](images/aw6.png) |
-| Security group created | ![Security group](images/aw8.png) |
-| SSM policy attached | ![SSM policy](images/aw9.png) |
-| Instance launched | ![Instance launched](images/aw10.png) |
-| Identify the new disk | ![lsblk](images/aw11.png) |
-| Install Apache | ![Install httpd](images/aw12.png) |
-| Apache running | ![httpd status](images/aw13.png) |
-| File on disk, served locally | ![curl localhost](images/aw14.png) |
-| Site in the browser | ![Browser](images/aw15.png) |
-| Backup script and first run | ![Backup script](images/aw16.png) |
-| Install cron | ![cronie](images/aw17.png) |
-| Cron running and scheduled | ![cron schedule](images/aw18.png) |
-| Snapshot created | ![Snapshot created](images/aw19.png) |
-| Snapshot completed | ![Snapshot completed](images/aw20.png) |
-| Update path: Version 2 live | ![Version 2](images/aw21.png) |
-| Reboot initiated | ![Reboot](images/aw22.png) |
-| After reboot: disk mounted, Apache active, backup run, file deleted | ![After reboot](images/aw23.png) |
-| Site broken after deletion (Apache default page) | ![Default page](images/aw24.png) |
-| Restore from the S3 backup | ![Restore](images/aw25.png) |
-| Site restored | ![Site restored](images/aw26.png) |
+| Create bucket | ![Create bucket](/aw1.png) |
+| Bucket created | ![Bucket created](/sw2.png) |
+| Policy created | ![Policy created](/aw3.png) |
+| Role created | ![Role created](/aw4.png) |
+| Role with policy | ![Role permissions](/aw5.png) |
+| Trust relationship | ![Trust relationship](/aw6.png) |
+| Security group created | ![Security group](/aw8.png) |
+| SSM policy attached | ![SSM policy](/aw9.png) |
+| Instance launched | ![Instance launched](/aw10.png) |
+| Identify the new disk | ![lsblk](/aw11.png) |
+| Install Apache | ![Install httpd](/aw12.png) |
+| Apache running | ![httpd status](/aw13.png) |
+| File on disk, served locally | ![curl localhost](/aw14.png) |
+| Site in the browser | ![Browser](/aw15.png) |
+| Backup script and first run | ![Backup script](/aw16.png) |
+| Install cron | ![cronie](/aw17.png) |
+| Cron running and scheduled | ![cron schedule](/aw18.png) |
+| Snapshot created | ![Snapshot created](/aw19.png) |
+| Snapshot completed | ![Snapshot completed](/aw20.png) |
+| Update path: Version 2 live | ![Version 2](/aw21.png) |
+| Reboot initiated | ![Reboot](/aw22.png) |
+| After reboot: disk mounted, Apache active, backup run, file deleted | ![After reboot](/aw23.png) |
+| Site broken after deletion (Apache default page) | ![Default page](/aw24.png) |
+| Restore from the S3 backup | ![Restore](/aw25.png) |
+| Site restored | ![Site restored](/aw26.png) |
 
 ## Next steps
 
